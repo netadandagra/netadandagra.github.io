@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>某天成为公主_某天成为公主漫画剧情解析_某天成为公主人物介绍</title>
+<meta name="description" content="某天成为公主官方品牌站，提供某天成为公主漫画剧情解析、人物介绍、阅读指南与周边资讯，带你了解希娅与父王的故事。">
+<meta name="keywords" content="某天成为公主,某天成为公主漫画,某天成为公主剧情,某天成为公主人物,希娅">
+<meta property="og:title" content="某天成为公主｜品牌官方网站">
+<meta property="og:description" content="某天成为公主漫画剧情解析、人物介绍与阅读指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8d5fd3;
+  --brand-2:#c78bd9;
+  --brand-deep:#3b2a56;
+  --accent:#e9a6c9;
+  --ink:#1f1a2b;
+  --ink-2:#4a4360;
+  --muted:#756a8c;
+  --line:#ded3ee;
+  --surface:#ffffff;
+  --surface-2:#f6f1fb;
+  --surface-3:#efe6fa;
+  --gold:#c69a55;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(59,42,86,.10);
+  --shadow-2:0 18px 50px rgba(59,42,86,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h1{font-size:clamp(2rem,5.2vw,3.4rem);margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem);margin:0 0 .5em}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);margin:0 0 .5em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#2a1a40}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.04em}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:44px;height:44px;border:1px solid var(--line);background:var(--surface);
+  border-radius:12px;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s}
+.main-nav a:hover{background:var(--surface-3);color:var(--brand-deep)}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff !important;
+  padding:.55rem 1.05rem !important;border-radius:999px;box-shadow:var(--shadow);
+}
+.nav-cta:hover{filter:brightness(1.06)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(233,166,201,.45),transparent 60%),
+    radial-gradient(700px 420px at 8% 105%,rgba(141,95,211,.30),transparent 62%),
+    linear-gradient(165deg,#fbf7ff 0%,#f2e9fc 55%,#fdf6fb 100%);
+  padding:clamp(3rem,7vw,5.2rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge-line{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;padding:.35rem .9rem;border-radius:999px;box-shadow:var(--shadow);margin-bottom:1.1rem}
+.badge-line i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.8rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-2);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--surface-3);transform:translateY(-2px);color:var(--brand-deep)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-facts div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.hero-facts div span{font-size:.83rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art img{border-radius:26px;box-shadow:var(--shadow-2);border:6px solid #fff}
+.art-tag{
+  position:absolute;bottom:1.1rem;left:1.1rem;right:1.1rem;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
+  border-radius:16px;padding:.7rem .95rem;font-size:.85rem;color:var(--brand-deep);
+  box-shadow:var(--shadow);display:flex;justify-content:space-between;gap:.6rem;align-items:center;
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-kicker{display:block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* story */
+#story{background:var(--surface)}
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,1.6rem)}
+.story-card{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.5rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.story-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.story-card .idx{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:#fff;color:var(--brand);font-weight:800;font-size:.9rem;box-shadow:var(--shadow);margin-bottom:.8rem;
+}
+.story-card p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* characters */
+#characters{background:linear-gradient(180deg,#fbf8ff,#f4ecfc)}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:var(--shadow)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;box-shadow:var(--shadow)}
+.search-box input{border:0;outline:0;padding:.45rem .2rem;font:inherit;font-size:.9rem;width:clamp(120px,26vw,220px);background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:var(--muted)}
+.search-empty{display:none;margin:-.6rem 0 1.4rem;color:var(--muted);font-size:.9rem}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:clamp(1rem,2.2vw,1.5rem)}
+.char-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.char-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-2)}
+.char-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--surface-3)}
+.char-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.char-card:hover .char-thumb img{transform:scale(1.06)}
+.char-role{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(59,42,86,.82);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.char-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.char-body h3{font-size:1.08rem;margin-bottom:.35rem}
+.char-body p{font-size:.9rem;color:var(--ink-2);flex:1;margin-bottom:.9rem}
+.char-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.95rem}
+.tag{font-size:.74rem;color:var(--brand-deep);background:var(--surface-3);padding:.2rem .55rem;border-radius:8px}
+.char-actions{display:flex;gap:.5rem;align-items:center;border-top:1px dashed var(--line);padding-top:.85rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font:inherit;font-size:.82rem;padding:.35rem .7rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.icon-btn.liked{background:#fdeaf3;border-color:var(--accent);color:#a83c72}
+.icon-btn.saved{background:#ece3fb;border-color:var(--brand-2);color:var(--brand-deep)}
+
+/* reading guide timeline */
+#guide{background:var(--surface)}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.7rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:4px solid var(--brand);box-shadow:0 0 0 4px var(--surface-3);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.2rem}
+.timeline span{display:block;font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.08em;margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* news */
+#news{background:linear-gradient(180deg,#f4ecfc,#fbf8ff)}
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.news-date{text-align:center;background:var(--surface-3);border-radius:12px;padding:.5rem .75rem;min-width:64px}
+.news-date strong{display:block;font-size:1.2rem;color:var(--brand-deep);line-height:1}
+.news-date span{font-size:.72rem;color:var(--muted)}
+.news-item h3{font-size:1rem;margin:0 0 .25rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.news-more{font-size:.82rem;color:var(--brand);white-space:nowrap;font-weight:700}
+
+/* faq */
+#faq{background:var(--surface)}
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface-2);overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;font:inherit;font-weight:700;color:var(--brand-deep);
+  padding:1rem 1.2rem;text-align:left;cursor:pointer;
+}
+.faq-q:hover{background:var(--surface-3)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* comment & subscribe */
+#community{background:linear-gradient(135deg,#3b2a56,#6a4a9c 60%,#8d5fd3);color:#fff}
+#community h2,#community .sec-kicker{color:#fff}
+#community .sec-kicker{color:#e9c6f5}
+#community p{color:rgba(255,255,255,.86)}
+.community-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:start}
+.panel{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.5rem;backdrop-filter:blur(6px)}
+.comment-item{background:rgba(255,255,255,.12);border-radius:12px;padding:.85rem 1rem;margin-bottom:.7rem;font-size:.9rem}
+.comment-item strong{display:block;font-size:.84rem;color:#f0d3ff;margin-bottom:.15rem}
+.comment-item small{color:rgba(255,255,255,.62)}
+button.btn-subscribe{background:#fff;color:var(--brand-deep)}
+button.btn-subscribe:hover{color:var(--brand-deep)}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe-form input{
+  flex:1 1 190px;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;padding:.75rem 1rem;font:inherit;font-size:.9rem;
+}
+.subscribe-form input::placeholder{color:rgba(255,255,255,.65)}
+.subscribe-form input:focus{outline:3px solid var(--accent);outline-offset:2px}
+.form-note{font-size:.82rem;color:#f0d3ff;min-height:1.4em;margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#2a1f3d;color:rgba(255,255,255,.78);padding:3rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{font-size:.95rem;color:#fff;letter-spacing:.08em;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-about p{font-size:.88rem;margin-bottom:.8rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:rgba(255,255,255,.6)}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-2);transition:transform .3s ease;z-index:80;opacity:0;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0);opacity:1}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{order:-1}
+  .community-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .char-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px;overflow:auto}
+  .main-nav ul{flex-direction:column;padding:.6rem 0}
+  .main-nav a{padding:.85rem 1.2rem;border-radius:0}
+  .header-bar{gap:.5rem}
+  .story-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:auto 1fr;gap:.85rem}
+  .news-more{grid-column:2;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-facts{gap:1rem}
+}
+@media (max-width:520px){
+  body{font-size:.96rem}
+  .card-grid{grid-template-columns:1fr}
+  .art-tag{flex-direction:column;align-items:flex-start;gap:.2rem;font-size:.78rem}
+  .timeline li{padding-left:2.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">公</span>
+      <span>某天成为公主</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">故事梗概</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">读者社区</a></li>
+        <li><a class="nav-cta" href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge-line"><i aria-hidden="true"></i>品牌官方站点 · 持续更新中</span>
+        <h1>某天成为公主：<em>一场关于命运与父爱的宫廷长卷</em></h1>
+        <p class="hero-lead">《某天成为公主》以童年重生为起点，讲述希娅如何用小小的勇气改写宫廷的结局。这里汇集某天成为公主剧情解析、人物关系梳理、章节阅读顺序与最新动态，帮助新读者快速入门，也让老朋友重温那些值得反复的瞬间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">查看人物档案</a>
+          <a class="btn btn-ghost" href="#guide">阅读顺序指南</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>6</strong><span>核心人物档案</span></div>
+          <div><strong>12</strong><span>剧情节点梳理</span></div>
+          <div><strong>每周</strong><span>社区精选更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="某天成为公主主题插画：紫色宫廷夜色与星光下的城堡剪影" width="900" height="620" loading="eager" decoding="async">
+        <div class="art-tag">
+          <span>本期主题：宫廷夜色与命运篇章</span>
+          <span aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Story</span>
+        <h2>某天成为公主的故事梗概</h2>
+        <p>《某天成为公主》的魅力不在于王冠本身，而在于一个孩子在陌生的宫廷里学会理解人心。以下四个切面，概括了这部作品最值得关注的叙事骨架。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card reveal">
+          <span class="idx" aria-hidden="true">01</span>
+          <h3>童年重生的起点</h3>
+          <p>故事从一个被冷落的公主开始。希娅在成年后遗憾离世，却在十岁的清晨重新睁开眼睛。这一次，她不再等待命运的判决，而是主动走向父王，用孩子特有的坦率和直觉，试探这个被流言包围的男人真正的样子。重生设定是某天成为公主最鲜明的标签，但真正打动人的，是她把"重来一次"变成了"认真一次"。</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="idx" aria-hidden="true">02</span>
+          <h3>父女之间的试探与靠近</h3>
+          <p>克劳德并非传统意义上的温柔父亲。他沉默、克制、习惯用威严隔绝情感；而希娅则用一次次不设防的靠近，慢慢撕开那道缝隙。这种双向的适应过程，构成了某天成为公主剧情的核心节奏——父爱不是突然降临的，而是在一顿饭、一次同行、一场争执中一点点积累起来的。</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="idx" aria-hidden="true">03</span>
+          <h3>宫廷里的旁观者与真话</h3>
+          <p>围绕希娅的侍女、骑士、魔法师与哥哥卢卡斯，每个人都带着自己的立场与秘密。作品很少用非黑即白的善恶划分角色，而是让每个人物在不同阶段暴露柔软的一面。正因如此，某天成为公主人物关系图读起来格外耐人寻味：没有谁只是工具，每个人都推动着情节与情感的方向。</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="idx" aria-hidden="true">04</span>
+          <h3>被改写的结局</h3>
+          <p>故事的中后段不断回收早期埋下的伏笔：一件旧物、一句承诺、一次未曾说出口的抱歉。某天成为公主并不回避宿命的重量，却也始终相信人的选择具有力量。当结尾处父女二人终于能够平静地并肩而行时，读者会发现，真正被拯救的并不只有一个人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Characters</span>
+        <h2>某天成为公主人物介绍</h2>
+        <p>用标签筛选或直接搜索，快速找到你想了解的角色。点击卡片上的点赞与收藏，可以标记你最想反复阅读的篇章。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="chips" role="group" aria-label="人物标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="王室" aria-pressed="false">王室成员</button>
+          <button class="chip" data-filter="伙伴" aria-pressed="false">同行伙伴</button>
+          <button class="chip" data-filter="神秘" aria-pressed="false">神秘角色</button>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="charSearch" placeholder="搜索人物或关键词" aria-label="搜索人物">
+        </label>
+      </div>
+      <p class="search-empty" id="searchEmpty">没有找到匹配的人物，换个关键词试试，例如"希娅""骑士""魔法"。</p>
+
+      <div class="card-grid" id="charGrid">
+        <article class="char-card reveal" data-tags="王室 公主 主角" data-keywords="希娅 公主 重生 主角">
+          <div class="char-thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="希娅人物示意图：某天成为公主主角的温柔侧影" width="700" height="525" loading="lazy" decoding="async">
+            <span class="char-role">主角 · 王室</span>
+          </div>
+          <div class="char-body">
+            <h3>希娅</h3>
+            <p>穿进童话的公主，带着成年人的记忆回到十岁。她最大的武器不是预知，而是愿意真诚与人相处的性格。希娅在城堡里学会的第一件事，是确认"自己值得被爱"。</p>
+            <div class="char-tags"><span class="tag">重生</span><span class="tag">率真</span><span class="tag">成长</span></div>
+            <div class="char-actions">
+              <button class="icon-btn like" data-label="希娅" aria-pressed="false">♡ <span class="n">128</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card reveal" data-tags="王室 父王 国王" data-keywords="克劳德 父王 皇帝 君王">
+          <div class="char-thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="克劳德人物示意图：某天成为公主中年君王的沉稳形象" width="700" height="525" loading="lazy" decoding="async">
+            <span class="char-role">君王 · 王室</span>
+          </div>
+          <div class="char-body">
+            <h3>克劳德</h3>
+            <p>帝国的君王，也是希娅的父亲。习惯于独自承担一切的男人，在女儿的直视下逐渐显露出不擅表达的温柔。他的每一点松动，都是某天成为公主剧情的关键节点。</p>
+            <div class="char-tags"><span class="tag">冷峻</span><span class="tag">父爱</span><span class="tag">责任</span></div>
+            <div class="char-actions">
+              <button class="icon-btn like" data-label="克劳德" aria-pressed="false">♡ <span class="n">164</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card reveal" data-tags="王室 哥哥 神秘" data-keywords="卢卡斯 哥哥 王子 神秘 魔法">
+          <div class="char-thumb">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="卢卡斯人物示意图：某天成为公主中气质清冷的王子形象" width="700" height="525" loading="lazy" decoding="async">
+            <span class="char-role">王子 · 神秘</span>
+          </div>
+          <div class="char-body">
+            <h3>卢卡斯</h3>
+            <p>若有若无地出现在城堡各个角落的兄长，语气轻慢却总在关键时刻出现。他身上藏着与魔法有关的旧事，也是某天成为公主读者讨论度最高的人物之一。</p>
+            <div class="char-tags"><span class="tag">神秘</span><span class="tag">魔法</span><span class="tag">兄长</span></div>
+            <div class="char-actions">
+              <button class="icon-btn like" data-label="卢卡斯" aria-pressed="false">♡ <span class="n">193</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card reveal" data-tags="伙伴 骑士 护卫" data-keywords="菲力斯 骑士 护卫 忠诚">
+          <div class="char-thumb">
+            <img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=700&q=80" alt="菲力斯人物示意图：某天成为公主中忠诚可靠的骑士形象" width="700" height="525" loading="lazy" decoding="async">
+            <span class="char-role">骑士 · 伙伴</span>
+          </div>
+          <div class="char-body">
+            <h3>菲力斯</h3>
+            <p>沉默寡言的骑士，回答问题永远简洁。他对命令没有丝毫犹豫，却在日复一日的护卫中注意到了公主的细小心意。这类克制的陪伴，是某天成为公主人物关系里最稳的一块基石。</p>
+            <div class="char-tags"><span class="tag">忠诚</span><span class="tag">少言</span><span class="tag">守护</span></div>
+            <div class="char-actions">
+              <button class="icon-btn like" data-label="菲力斯" aria-pressed="false">♡ <span class="n">117</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card reveal" data-tags="伙伴 侍女" data-keywords="莉莉 侍女 宫人 陪伴">
+          <div class="char-thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="莉莉人物示意图：某天成为公主中温和亲切的侍女形象" width="700" height="525" loading="lazy" decoding="async">
+            <span class="char-role">侍女 · 伙伴</span>
+          </div>
+          <div class="char-body">
+            <h3>莉莉</h3>
+            <p>负责照料公主起居的侍女，话多、心细、偶尔莽撞。她总是第一个注意到希娅情绪变化的人，用最日常的方式撑起了城堡里的一角温度。</p>
+            <div class="char-tags"><span class="tag">细心</span><span class="tag">温暖</span><span class="tag">日常</span></div>
+            <div class="char-actions">
+              <button class="icon-btn like" data-label="莉莉" aria-pressed="false">♡ <span class="n">96</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card reveal" data-tags="神秘 魔法 王室" data-keywords="伊维尔 魔法 塔 神秘 学者">
+          <div class="char-thumb">
+            <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=700&q=80" alt="伊维尔人物示意图：某天成为公主中来自魔法塔的神秘人物" width="700" height="525" loading="lazy" decoding="async">
+            <span class="char-role">魔法师 · 神秘</span>
+          </div>
+          <div class="char-body">
+            <h3>伊维尔</h3>
+            <p>来自魔法塔的访客，说话总留三分余地。他在故事中既像引路人，又像旁观者，为某天成为公主的世界观补上了关于魔法与历史的另一层解释。</p>
+            <div class="char-tags"><span class="tag">魔法</span><span class="tag">伏笔</span><span class="tag">引路</span></div>
+            <div class="char-actions">
+              <button class="icon-btn like" data-label="伊维尔" aria-pressed="false">♡ <span class="n">84</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Reading Guide</span>
+        <h2>某天成为公主阅读指南：从入门到精读</h2>
+        <p>第一次接触某天成为公主的读者，可以按下面的顺序推进。每一段都标注了重点，方便对照回看，也适合作为二次阅读的路线图。</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span>第一阶段</span>
+          <h3>认识城堡与人物</h3>
+          <p>先记住名字与身份：希娅、克劳德、卢卡斯、菲力斯、莉莉。前期章节节奏轻快，重点在于建立人物性格与人际距离。建议放慢阅读速度，留意角色的第一句台词，它们往往决定了后续的印象。</p>
+        </li>
+        <li class="reveal">
+          <span>第二阶段</span>
+          <h3>读懂父女关系的转折</h3>
+          <p>中期剧情开始收紧。克劳德的沉默与希娅的试探不断发生碰撞，用日常小事积累信任的过程逐渐清晰。这一段常被读者认为最能体现某天成为公主的情感厚度，值得配合某天成为公主剧情解析一起看。</p>
+        </li>
+        <li class="reveal">
+          <span>第三阶段</span>
+          <h3>梳理魔法与往事</h3>
+          <p>关于魔法塔、旧日封印与家族往事的线索开始浮现。卢卡斯与伊维尔的行为需与前面章节对照理解，许多看似随意的细节在这里形成呼应。建议准备一份简易笔记，记录出现过的道具与地名。</p>
+        </li>
+        <li class="reveal">
+          <span>第四阶段</span>
+          <h3>回看结局与伏笔回收</h3>
+          <p>结局并非简单的"从此幸福"，而是把所有人物放回各自的轨道。回看前几章，会发现大量细节早已指向这一走向。某天成为公主之所以耐读，正因为它的情感转折都有迹可循。</p>
+        </li>
+        <li class="reveal">
+          <span>延伸阅读</span>
+          <h3>补充资料与同好讨论</h3>
+          <p>读完主线之后，可以浏览某天成为公主人物介绍、特典短篇与社区讨论。不同读者对角色动机的理解各有差异，交流往往能补全新视角，也会让一些被忽略的细节重新亮起来。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">News</span>
+        <h2>某天成为公主动态资讯</h2>
+        <p>整理近期与某天成为公主相关的更新、活动和读者反馈，便于集中浏览。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item reveal">
+          <div class="news-date"><strong>12</strong><span>12月</span></div>
+          <div>
+            <h3>新读者入门专题上线：一页看懂人物关系</h3>
+            <p>我们整理了希娅与城堡中主要人物的关系脉络，并标注了初读时的阅读顺序建议，方便刚接触某天成为公主的读者快速建立整体印象。</p>
+          </div>
+          <span class="news-more">查看详情</span>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><strong>28</strong><span>11月</span></div>
+          <div>
+            <h3>社区共读活动：父女关系的三个转折点</h3>
+            <p>本期共读聚焦某天成为公主剧情中父女相处的关键时刻，读者们围绕"沉默的表达方式"展开了讨论，并整理出一份高频提及的章节清单。</p>
+          </div>
+          <span class="news-more">查看详情</span>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><strong>15</strong><span>11月</span></div>
+          <div>
+            <h3>周边与联名信息汇总</h3>
+            <p>近期推出了以宫廷夜色为主题的系列文创，包含书签、明信片与角色立牌。某天成为公主的视觉元素以紫色与金色为主，现场陈列也延续了这一配色。</p>
+          </div>
+          <span class="news-more">查看详情</span>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><strong>02</strong><span>11月</span></div>
+          <div>
+            <h3>读者投票结果：最受欢迎的角色与瞬间</h3>
+            <p>在为期两周的投票中，希娅与克劳德的对手戏获得最多提名，卢卡斯的神秘感紧随其后。结果显示，读者最在意的仍是人物关系中的真诚与克制。</p>
+          </div>
+          <span class="news-more">查看详情</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">FAQ</span>
+        <h2>关于某天成为公主的常见问题</h2>
+        <p>点击问题即可展开答案，覆盖新手入门、阅读顺序与内容理解等高频疑问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">第一次看某天成为公主，需要提前了解什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>不需要太多准备。作品的开篇节奏舒缓，人物关系会随着剧情自然展开。建议先记住希娅、克劳德、卢卡斯这三位核心人物，其余角色在后续阅读中会逐渐清晰。若想更稳妥，可以先看本站的人物档案与阅读指南。</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">某天成为公主的核心看点是什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>核心在于情感的真实感与人物关系的层层递进。作品没有依赖夸张的冲突，而是让信任在日常细节里生长。父女之间从试探到默契、从误解到理解的过程，是最值得反复阅读的部分。</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">如何理解克劳德的人物形象？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>克劳德并不是天生冷淡的人。长久以来承担君王责任与过往伤痛的经历，让他习惯了把情绪收起来。希娅的出现让这种习惯出现裂缝，他的每一次退让都来之不易，这也是某天成为公主中最动人的线索之一。</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">卢卡斯的身份与作用该如何理解？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>卢卡斯在故事中承担了"信息与伏笔的携带者"这一角色。他了解一些宫廷之外的旧事，并在不同阶段为希娅提供指引。阅读时可以留意他每次出现的时机，通常都对应着剧情的一次转向。</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">读完主线之后还有延伸内容吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>有。可以关注社区里的剧情解析与人物讨论，也可以回看早前章节，寻找被忽略的细节。很多读者在第二次阅读时会发现新的呼应，这也是某天成为公主值得反复回味的缘故。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Community</span>
+        <h2>读者社区与订阅更新</h2>
+        <p>与其他读者交流对某天成为公主的理解，或订阅更新，第一时间获取人物档案、剧情解析与活动资讯。</p>
+      </div>
+      <div class="community-grid">
+        <div class="panel reveal" id="comments">
+          <h3>最新读者留言</h3>
+          <div class="comment-item"><strong>夜航星</strong><small>12月2日</small><p>重读到希娅第一次主动走向父王那段，还是会被那种小心翼翼打动，某天成为公主的细节真的很耐看。</p></div>
+          <div class="comment-item"><strong>紫藤与茶</strong><small>11月29日</small><p>卢卡斯每次出场都像在埋线索，看完人物介绍再回去翻，感觉很多细节对上了。</p></div>
+          <div class="comment-item"><strong>冬日铃兰</strong><small>11月26日</small><p>菲力斯和莉莉的日常段落是我最喜欢的部分，节奏轻松但不轻浮。</p></div>
+          <p style="font-size:.82rem;color:#f0d3ff;margin-top:1rem">留言内容以社区编辑整理发布。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>订阅更新提醒</h3>
+          <p>留下你的联系邮箱，我们会在人物档案或剧情解析更新时通知你。也可以把本站链接分享给同样喜欢某天成为公主的朋友。</p>
+          <form class="subscribe-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" name="email" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-subscribe" type="submit">立即订阅</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem">
+            <button class="btn btn-subscribe" id="copyLink" type="button">复制本页链接</button>
+            <button class="btn btn-subscribe" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="#top" style="color:#fff;margin-bottom:.9rem">
+          <span class="logo-mark" aria-hidden="true">公</span>
+          <span>某天成为公主</span>
+        </a>
+        <p>某天成为公主官方品牌站，专注整理作品相关的剧情解析、人物介绍与阅读指南，致力于为读者提供清晰、可信、便于查证的内容。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#story">故事梗概</a></li>
+          <li><a href="#characters">人物档案</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">读者社区</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 某天成为公主 品牌官方网站</span>
+      <span>某天成为公主 · 剧情解析 · 人物介绍 · 阅读指南</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 人物筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#charGrid .char-card'));
+  var searchInput = document.getElementById('charSearch');
+  var emptyTip = document.getElementById('searchEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var keyOk = q === '' || keys.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim() !== '' && document.querySelectorAll('#charGrid .char-card[style*="none"]').length === cards.length){
+      showToast('未找到匹配人物，请更换关键词');
+    }
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var current = parseInt(n.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        n.textContent = current - 1;
+        showToast('已取消点赞：' + btn.getAttribute('data-label'));
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        n.textContent = current + 1;
+        showToast('已点赞：' + btn.getAttribute('data-label'));
+      }
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在下次阅读时快速找到');
+      }
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formNote.style.color = '#ffd2dd';
+      formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    formNote.style.color = '#e9c6f5';
+    formNote.textContent = '订阅成功！我们会在内容更新时提醒 ' + v;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'absolute';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        fallback();
+        showToast('链接已复制到剪贴板');
+      });
+    }else{
+      fallback();
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '某天成为公主 品牌官方网站',
+        text: '某天成为公主剧情解析、人物介绍与阅读指南',
+        url: window.location.href
+      }).then(function(){
+        showToast('感谢分享');
+      }).catch(function(){});
+    }else{
+      showToast('请复制本页链接，分享给同样喜欢某天成为公主的朋友');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动出现动效 ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "某天成为公主",
+  "alternateName": "某天成为公主官方品牌站",
+  "url": "https://www.example.com/",
+  "description": "某天成为公主官方品牌站，提供某天成为公主漫画剧情解析、人物介绍、阅读指南与周边资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "某天成为公主",
+    "url": "https://www.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/#characters?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
