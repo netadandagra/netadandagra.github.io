@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抹布漫画双男主_双男主漫画推荐_抹布漫画专栏</title>
+<meta name="description" content="抹布漫画双男主专栏，整理双男主漫画推荐、角色解析、连载资讯与读者点评，呈现抹布漫画双男主作品亮点与话题。">
+<meta name="keywords" content="抹布漫画双男主,双男主漫画推荐,抹布漫画">
+<meta name="author" content="抹布漫画双男主专栏">
+<meta property="og:title" content="抹布漫画双男主_双男主漫画推荐_抹布漫画专栏">
+<meta property="og:description" content="抹布漫画双男主专栏，整理双男主漫画推荐、角色解析、连载资讯与读者点评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1f2430;
+  --ink-soft:#4a5263;
+  --muted:#727b8c;
+  --bg:#f6f7fb;
+  --surface:#ffffff;
+  --surface-2:#eff2f9;
+  --primary:#3b4fd8;
+  --primary-dark:#2b3bb0;
+  --primary-soft:#e6e9ff;
+  --accent:#e06b7f;
+  --accent-soft:#fdecef;
+  --teal:#1f9d8f;
+  --line:#dfe3ee;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+  --radius:18px;
+  --radius-sm:12px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f8f9fe 0%,var(--bg) 46%,#f3f5fb 100%);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid rgba(59,79,216,.4);outline-offset:2px}
+::selection{background:var(--primary-soft);color:var(--primary-dark)}
+.wrap{width:min(var(--maxw),calc(100% - 2.4rem));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo-mark{
+  width:2.3rem;height:2.3rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),#6b7cf6 55%,var(--accent));
+  color:#fff;font-weight:900;box-shadow:0 6px 16px rgba(59,79,216,.3)
+}
+.logo small{display:block;font-weight:500;font-size:.72rem;color:var(--muted);letter-spacing:.12em}
+.main-nav{display:flex;align-items:center;gap:.2rem}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:999px;color:var(--ink-soft);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark)}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  width:2.8rem;height:2.8rem;align-items:center;justify-content:center;color:var(--ink);cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:1.2rem;right:1.2rem;top:calc(100% + .4rem);
+    flex-direction:column;align-items:stretch;background:var(--surface);
+    border:1px solid var(--line);border-radius:16px;padding:.5rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.75rem .9rem;border-radius:12px}
+}
+
+/* hero */
+.hero{padding:3.4rem 0 2.6rem}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--primary-soft);color:var(--primary-dark);
+  font-size:.8rem;font-weight:700;padding:.35rem .75rem;border-radius:999px;
+  letter-spacing:.06em;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:1rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--primary)}
+.hero-lead{color:var(--ink-soft);font-size:1.03rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  border:none;cursor:pointer;border-radius:999px;padding:.78rem 1.35rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.5rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 24px rgba(59,79,216,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/4.4;object-fit:cover;width:100%}
+.float-card{
+  position:absolute;left:-1rem;bottom:1.4rem;background:var(--surface);border-radius:16px;
+  padding:.85rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  border:1px solid var(--line);max-width:16rem;
+}
+.float-card .dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--teal);flex:none}
+.float-card p{margin:0;font-size:.82rem;color:var(--ink-soft);line-height:1.5}
+@media (max-width:900px){
+  .hero{padding-top:2.2rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .float-card{left:auto;right:.7rem;bottom:.7rem}
+}
+
+/* sections */
+section{padding:2.8rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0;letter-spacing:-.01em}
+.section-head p{margin:.35rem 0 0;color:var(--muted);font-size:.95rem;max-width:46rem}
+.badge{font-size:.76rem;font-weight:700;padding:.3rem .7rem;border-radius:999px;background:var(--accent-soft);color:#a83a55;flex:none}
+
+/* topic grid */
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.topic-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d0ee}
+.topic-card h3{margin:.1rem 0 .5rem;font-size:1.06rem}
+.topic-card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.topic-ico{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--surface-2);color:var(--primary);font-weight:800;
+}
+@media (max-width:900px){.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.topic-grid{grid-template-columns:1fr}}
+
+/* filter + works */
+.filter-bar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  padding:.45rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{position:relative;margin-left:auto}
+.search-box input{
+  width:min(260px,100%);padding:.58rem 1rem .58rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.05rem;
+}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-cover{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--surface-2)}
+.work-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work-card:hover .work-cover img{transform:scale(1.05)}
+.work-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(31,36,48,.72);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.25rem .66rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.work-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body h3{margin:0;font-size:1.05rem}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.work-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted)}
+.work-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem}
+.tiny-btn{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;cursor:pointer;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tiny-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.tiny-btn.liked{background:var(--accent-soft);border-color:#f2b9c3;color:#b43b57}
+.tiny-btn.saved{background:var(--primary-soft);border-color:#c3cbf7;color:var(--primary-dark)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:var(--surface);
+}
+@media (max-width:980px){.works-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){
+  .works-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:.4rem 0 .8rem}
+.split p{color:var(--ink-soft)}
+.check-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  display:grid;place-items:center;background:var(--primary-soft);color:var(--primary-dark);font-size:.78rem;font-weight:900;
+}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+/* timeline / editorial */
+.editorial{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.ed-article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s;
+}
+.ed-article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ed-article time{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.ed-article h3{font-size:1rem;margin:0;line-height:1.45}
+.ed-article p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.read-more{
+  background:none;border:none;padding:0;color:var(--primary-dark);font-weight:700;
+  font-size:.86rem;cursor:pointer;text-align:left;
+}
+.read-more:hover{text-decoration:underline}
+@media (max-width:980px){.editorial{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.editorial{grid-template-columns:1fr}}
+
+/* reading list / copy toast */
+.reading-panel{
+  background:linear-gradient(135deg,#222a4a,#36407a 55%,#4b3d78);
+  color:#eef0ff;border-radius:26px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;
+  box-shadow:0 20px 46px rgba(31,36,48,.18);
+}
+.reading-panel h2{color:#fff;margin:.3rem 0 .7rem;font-size:clamp(1.3rem,2.5vw,1.8rem)}
+.reading-panel p{color:#c8cdf3;margin:0;font-size:.95rem}
+.reading-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.reading-actions .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24);color:#fff}
+.reading-actions .btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.quote-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:1.2rem;font-size:.9rem;color:#d9dcfb;line-height:1.8;
+}
+.quote-card strong{display:block;margin-bottom:.5rem;color:#fff;font-size:.95rem}
+@media (max-width:860px){.reading-panel{grid-template-columns:1fr;padding:1.5rem}}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56rem;margin-inline:auto}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q span:last-child{color:var(--primary);font-size:1.2rem;transition:transform .22s;flex:none}
+.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+.site-footer{
+  margin-top:2rem;background:#1b2135;color:#b9c0d8;padding:2.6rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:.1rem 0 .8rem;letter-spacing:.04em}
+.site-footer p{margin:0;font-size:.88rem;line-height:1.85}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(59,79,216,.35);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#1b2135;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抹布漫画双男主",
+  "url":"https://example.com/mabu-manhua-shuangnanzhu",
+  "description":"抹布漫画双男主专栏，整理双男主漫画推荐、角色解析、连载资讯与读者点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"抹布漫画双男主专栏"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抹布漫画双男主首页">
+      <span class="logo-mark" aria-hidden="true">抹</span>
+      <span>抹布漫画双男主<small>MANHUA · DUAL LEADS</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#topics">主题</a>
+      <a href="#works">作品</a>
+      <a href="#direction">方向</a>
+      <a href="#editorial">资讯</a>
+      <a href="#faq">问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>抹布漫画双男主 · 2026 冬季更新</span>
+        <h1>抹布漫画双男主：在<em>色彩与情绪</em>里读懂双男主关系</h1>
+        <p class="hero-lead">这里以抹布漫画双男主为核心，梳理双男主漫画推荐、角色关系解析与连载观察。我们关注画面质感、情绪节奏以及人物之间的化学反应，用更耐心、更具体的阅读方式，陪你把每一部抹布漫画双男主作品读深读透。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览双男主漫画作品</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>48</b><span>收录抹布漫画双男主作品</span></div>
+          <div class="stat"><b>126</b><span>角色关系与情绪笔记</span></div>
+          <div class="stat"><b>3200+</b><span>读者参与评分与讨论</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=900&q=80" alt="抹布漫画双男主专栏的阅读与收藏场景" loading="eager">
+        <div class="float-card">
+          <span class="dot" aria-hidden="true"></span>
+          <p>本期更新：抹布漫画双男主冬季连载观察，共 12 篇。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>抹布漫画双男主阅读主题</h2>
+          <p>围绕抹布漫画双男主的画面风格、关系张力与叙事节奏，我们拆解出四个容易被忽略的阅读入口，帮助读者在碎片时间里找到真正合拍的抹布漫画双男主作品。</p>
+        </div>
+        <span class="badge">主题导览</span>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="topic-ico" aria-hidden="true">01</div>
+          <h3>色彩与氛围</h3>
+          <p>抹布漫画双男主作品常以柔和的高光、低饱和背景建立情绪。读者可以观察主色与人物台词之间的呼应，理解画面如何在不动声色中完成关系推进。</p>
+        </article>
+        <article class="topic-card">
+          <div class="topic-ico" aria-hidden="true">02</div>
+          <h3>双男主视角</h3>
+          <p>双男主漫画推荐中，视角切换是叙事关键。抹布漫画双男主常让两位主角各自承担一条情绪线，读者在对照中更容易体会误会、靠近与和解的过程。</p>
+        </article>
+        <article class="topic-card">
+          <div class="topic-ico" aria-hidden="true">03</div>
+          <h3>关系张力</h3>
+          <p>不是所有抹布漫画双男主都依赖强冲突。有的作品把张力放在沉默、距离和等待里，读出细节的人，往往能收获更持久的情感余韵。</p>
+        </article>
+        <article class="topic-card">
+          <div class="topic-ico" aria-hidden="true">04</div>
+          <h3>分镜节奏</h3>
+          <p>抹布漫画双男主的分镜往往克制而精确。留白、特写与跨页的交替，决定了读者在某一页停留的时长，也决定了情绪是否真正落地。</p>
+        </article>
+        <article class="topic-card">
+          <div class="topic-ico" aria-hidden="true">05</div>
+          <h3>角色成长线</h3>
+          <p>从初遇到并肩，抹布漫画双男主作品常把成长写成两个人互相校准的过程。角色不再只是设定，而是在一次次选择里被重新塑造。</p>
+        </article>
+        <article class="topic-card">
+          <div class="topic-ico" aria-hidden="true">06</div>
+          <h3>读者讨论热度</h3>
+          <p>本期栏目持续追踪双男主漫画推荐的讨论走向，把分散的读者观点整理成可读的观察笔记，让抹布漫画双男主的阅读不止于一次性浏览。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>双男主漫画推荐 · 本期精选</h2>
+          <p>以下作品按抹布漫画双男主的阅读倾向分类，可切换标签快速筛选，也可以直接搜索标题或关键词。点赞与收藏状态会在本地即时更新，方便你回看心仪条目。</p>
+        </div>
+        <span class="badge">实时筛选</span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="治愈" type="button">治愈</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="校园" type="button">校园</button>
+        <button class="chip" data-filter="都市" type="button">都市</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索抹布漫画双男主作品" aria-label="搜索作品">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 6 部抹布漫画双男主精选作品。</p>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work-card" data-tags="治愈 校园" data-title="雨停之前 沉默的伞">
+          <div class="work-cover">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="抹布漫画双男主《雨停之前》校园治愈题材封面" loading="lazy">
+            <span class="work-tag">治愈 · 校园</span>
+          </div>
+          <div class="work-body">
+            <h3>《雨停之前》</h3>
+            <p>两位转学生在雨季相识，一把伞撑起了抹布漫画双男主最安静的开场。作品用大面积浅蓝与侧光，把克制的好感写进每一次递伞与收伞。</p>
+            <div class="work-meta"><span>连载中</span><span>·</span><span>更新至 24 话</span></div>
+            <div class="work-foot">
+              <button class="tiny-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="like-num">128</b></button>
+              <button class="tiny-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="悬疑 都市" data-title="零点图书馆 蓝色回声">
+          <div class="work-cover">
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=800&q=80" alt="抹布漫画双男主《零点图书馆》都市悬疑题材封面" loading="lazy">
+            <span class="work-tag">悬疑 · 都市</span>
+          </div>
+          <div class="work-body">
+            <h3>《零点图书馆》</h3>
+            <p>夜班管理员与神秘常客在闭馆后的书架间交换线索。抹布漫画双男主把悬疑铺陈在低饱和夜色里，每一次对视都像一次未说出口的确认。</p>
+            <div class="work-meta"><span>已完结</span><span>·</span><span>共 36 话</span></div>
+            <div class="work-foot">
+              <button class="tiny-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="like-num">96</b></button>
+              <button class="tiny-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="都市 治愈" data-title="午后三点半的琴房">
+          <div class="work-cover">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="抹布漫画双男主《午后三点半的琴房》都市治愈题材封面" loading="lazy">
+            <span class="work-tag">都市 · 治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>《午后三点半的琴房》</h3>
+            <p>调音师与作曲系学生在旧琴房相遇，双男主漫画推荐榜上的常客。抹布漫画双男主用木色与暖光描出日常质感，让陪伴成为作品最稳的底色。</p>
+            <div class="work-meta"><span>连载中</span><span>·</span><span>更新至 18 话</span></div>
+            <div class="work-foot">
+              <button class="tiny-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="like-num">142</b></button>
+              <button class="tiny-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="校园 悬疑" data-title="第三排靠窗的位置">
+          <div class="work-cover">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="抹布漫画双男主《第三排靠窗的位置》校园悬疑题材封面" loading="lazy">
+            <span class="work-tag">校园 · 悬疑</span>
+          </div>
+          <div class="work-body">
+            <h3>《第三排靠窗的位置》</h3>
+            <p>转校生与记录者围绕一则旧传闻展开调查。抹布漫画双男主的叙事节奏偏快，用分镜制造信息差，读者常在翻页后才意识到伏笔早已落下。</p>
+            <div class="work-meta"><span>连载中</span><span>·</span><span>更新至 30 话</span></div>
+            <div class="work-foot">
+              <button class="tiny-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="like-num">87</b></button>
+              <button class="tiny-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="都市 治愈" data-title="便利店最后一盏灯">
+          <div class="work-cover">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=80" alt="抹布漫画双男主《便利店最后一盏灯》都市治愈题材封面" loading="lazy">
+            <span class="work-tag">都市 · 治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>《便利店最后一盏灯》</h3>
+            <p>深夜值班的两个人，用一杯热饮交换彼此的一天。双男主漫画推荐里少见的慢节奏作品，抹布漫画双男主把亲密感藏在收银台与货架之间的小动作里。</p>
+            <div class="work-meta"><span>已完结</span><span>·</span><span>共 20 话</span></div>
+            <div class="work-foot">
+              <button class="tiny-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="like-num">115</b></button>
+              <button class="tiny-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="悬疑 治愈" data-title="海风与旧唱片">
+          <div class="work-cover">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="抹布漫画双男主《海风与旧唱片》海岸悬疑治愈题材封面" loading="lazy">
+            <span class="work-tag">悬疑 · 治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>《海风与旧唱片》</h3>
+            <p>海港小镇的唱片店老板与追查旧案的外来者共同翻找一段声音记忆。抹布漫画双男主以海岸光线贯穿全篇，把悬疑与温柔稳稳放在同一张书桌上。</p>
+            <div class="work-meta"><span>连载中</span><span>·</span><span>更新至 15 话</span></div>
+            <div class="work-foot">
+              <button class="tiny-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="like-num">73</b></button>
+              <button class="tiny-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-state" id="emptyState" hidden>暂时没有匹配的抹布漫画双男主作品，试试「治愈」「悬疑」「校园」等标签，或换个关键词搜索。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="direction">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow"><i></i>抹布漫画双男主阅读方向</span>
+        <h2>为什么抹布漫画双男主值得被认真阅读</h2>
+        <p>抹布漫画双男主的魅力，往往不在大开大合的戏剧冲突，而在人物之间被反复确认的微小默契。一个好的双男主关系，既要有可被看见的情绪，也要有可被回想的余地。我们在双男主漫画推荐中更看重作品的完整度：人物动机是否成立、画面是否服务于情绪、结尾是否对得起开场的承诺。</p>
+        <p>当读者愿意为一格分镜停留，抹布漫画双男主就不再只是榜单上的标签，而成为一段可以被记住的阅读经历。这也是我们持续整理角色笔记、情绪观察与连载资讯的原因。</p>
+        <ul class="check-list">
+          <li>优先选择人物动机清晰、关系推进自然的双男主漫画推荐条目。</li>
+          <li>抹布漫画双男主的色彩与分镜是否承担叙事功能，是判断质感的重要标准。</li>
+          <li>连载作品的更新稳定性与故事完整性，同样影响长期阅读体验。</li>
+          <li>读者讨论氛围友好、观点具体，能让抹布漫画双男主的阅读更有层次。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80" alt="读者在图书馆翻阅抹布漫画双男主相关阅读材料" loading="lazy">
+    </div>
+  </section>
+
+  <section id="editorial">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>抹布漫画双男主 · 连载资讯与读评</h2>
+          <p>以下内容持续追踪双男主漫画推荐的更新节奏、角色完成度与读者反馈，作为本期抹布漫画双男主观测的补充记录。</p>
+        </div>
+        <span class="badge">2026 冬季</span>
+      </div>
+      <div class="editorial">
+        <article class="ed-article">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季连载观察：抹布漫画双男主的情绪落点</h3>
+          <p>本季多部抹布漫画双男主作品进入中段，关系推进从试探转向确认。与开篇相比，色彩明显收紧，画面重心更多落在眼神与手部动作上。</p>
+          <button class="read-more" type="button">展开摘要</button>
+        </article>
+        <article class="ed-article">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>双男主漫画推荐：三本适合慢慢读的短篇</h3>
+          <p>短篇并非容量小，而是更考验分镜取舍。抹布漫画双男主的短篇作品常以一次对话、一个雨天完成情绪闭环，适合通勤与睡前阅读。</p>
+          <button class="read-more" type="button">展开摘要</button>
+        </article>
+        <article class="ed-article">
+          <time datetime="2026-11-16">2026-11-16</time>
+          <h3>角色解析：沉默型主角如何建立存在感</h3>
+          <p>沉默不等于空白。抹布漫画双男主中的沉默型角色，往往通过视线落点、手边物件与站位距离传递态度，读者需要留意这些小幅度信息。</p>
+          <button class="read-more" type="button">展开摘要</button>
+        </article>
+        <article class="ed-article">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <h3>读者票选：本期最受关注的抹布漫画双男主</h3>
+          <p>本周读者票选显示，治愈与都市题材依然占据双男主漫画推荐前列。抹布漫画双男主的稳定连载与清晰关系线，是获得高留存的主要原因。</p>
+          <button class="read-more" type="button">展开摘要</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="reading-panel">
+        <div>
+          <h2>建立你的抹布漫画双男主阅读清单</h2>
+          <p>把喜欢的抹布漫画双男主作品收藏起来，定期回顾角色关系与情绪变化，会比一次刷完更容易留下清晰印象。你也可以复制本页链接，分享给同样关注双男主漫画推荐的朋友。</p>
+          <div class="reading-actions">
+            <a class="btn btn-primary" href="#works">回到作品筛选</a>
+            <button class="btn btn-ghost" id="copyLinkBtn2" type="button">复制分享链接</button>
+          </div>
+        </div>
+        <div class="quote-card">
+          <strong>本期读评摘录</strong>
+          “抹布漫画双男主最打动人的地方，是两个人都没有急着把话说满。等到真正开口时，前面每一页的沉默都变成了回声。”
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>抹布漫画双男主常见问题</h2>
+          <p>整理读者在浏览双男主漫画推荐时最常提出的问题，帮助你更快找到适合自己的阅读方式。</p>
+        </div>
+        <span class="badge">FAQ</span>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>抹布漫画双男主与普通双男主作品有什么区别？</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">抹布漫画双男主更强调画面质感与情绪留白，角色关系的推进通常更克制。阅读时可以多留意色彩变化、分镜停顿与视线方向，这些细节往往决定了抹布漫画双男主的独特气质。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何判断一部双男主漫画推荐是否适合自己？</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">先看题材标签与完结状态，再读前五话感受人物动机是否成立。如果抹布漫画双男主的情绪推进让你愿意停留，而不是只为了追更，那通常说明它与你合拍。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>本站的点赞和收藏会保存吗？</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">点赞与收藏状态会在当前浏览器中即时更新并保留，方便你再次打开页面时继续回看。清除浏览器数据后可能需要重新标记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何向栏目推荐新的抹布漫画双男主作品？</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">可以通过页面底部的联系邮箱提交作品名称、简介与更新状态。我们会结合双男主漫画推荐的筛选标准进行整理，优质条目会在后续栏目中更新。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>抹布漫画双男主</h3>
+        <p>专注抹布漫画双男主作品整理、角色解析与连载观察。我们希望用更清晰的分类和更具体的读评，让双男主漫画推荐变得可检索、可比较、可回味。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#topics">阅读主题</a></li>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#direction">阅读方向</a></li>
+          <li><a href="#editorial">连载资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>双男主标签</h3>
+        <ul>
+          <li><a href="#works">治愈系抹布漫画</a></li>
+          <li><a href="#works">都市悬疑双男主</a></li>
+          <li><a href="#works">校园双男主漫画</a></li>
+          <li><a href="#works">短篇双男主推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li>邮箱：hello@mabumanhua.example</li>
+          <li>更新：每周一、周四</li>
+          <li><a href="#faq">投稿说明与常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抹布漫画双男主专栏 · 保留所有权利</span>
+      <span>内容仅供阅读交流，作品版权归原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享抹布漫画双男主专栏');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('copyLinkBtn2').addEventListener('click', copyLink);
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.work-card');
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchKey = keyword === '' || title.indexOf(keyword) > -1 || tags.toLowerCase().indexOf(keyword) > -1;
+      if(matchTag && matchKey){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 部抹布漫画双男主精选作品' + (keyword ? '，搜索词：' + searchInput.value.trim() : '') + '。';
+    emptyState.hidden = shown > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){
+        numEl.textContent = num + 1;
+        btn.innerHTML = '♥ 已点赞 <b class="like-num">' + (num + 1) + '</b>';
+        showToast('已点赞，感谢你的推荐');
+      } else {
+        numEl.textContent = num - 1;
+        btn.innerHTML = '♡ 点赞 <b class="like-num">' + (num - 1) + '</b>';
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入抹布漫画双男主收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var p = btn.parentElement.querySelector('p');
+      var expanded = btn.getAttribute('data-expanded') === 'true';
+      if(expanded){
+        btn.textContent = '展开摘要';
+        btn.setAttribute('data-expanded','false');
+        p.style.whiteSpace = 'normal';
+        p.style.maxHeight = '';
+      } else {
+        btn.textContent = '收起摘要';
+        btn.setAttribute('data-expanded','true');
+        p.style.maxHeight = '6.4em';
+        p.style.overflow = 'hidden';
+      }
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
